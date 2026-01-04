@@ -1,0 +1,1 @@
+Data (Dữ liệu) là tập hợp các sự kiện, số liệu, thông tin thô, chưa được xử lý, có thể là số, văn bản, hình ảnh, âm thanh, v.v., trở thành thông tin có ý nghĩa khi được tổ chức, phân tích và diễn giải, giúp doanh nghiệp hiểu khách hàng, cải thiện sản phẩm, ra quyết định và tối ưu hóa hoạt động kinh doanh trong kỷ nguyên số. 
